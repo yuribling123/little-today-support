@@ -6,51 +6,17 @@
   <meta name="description" content="Help and contact information for Little Today: Mood Diary.">
   <meta name="theme-color" content="#fbf8f5">
   <title>Support · Little Today: Mood Diary</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #332c2b;
-      --muted: #756b68;
-      --paper: #fbf8f5;
-      --card: #fffefd;
-      --rose: #bd6480;
-      --rose-soft: #f7e9ed;
-      --line: #eee5e1;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: radial-gradient(ellipse at 80% 0%, #f7e9ed 0, transparent 33rem), var(--paper);
-      color: var(--ink);
-      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    main { width: min(760px, calc(100% - 32px)); margin: 0 auto; padding: 64px 0 48px; }
-    header { margin-bottom: 30px; }
-    .eyebrow { color: var(--rose); font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-    h1 { margin: 10px 0 8px; font-size: clamp(2rem, 7vw, 3rem); line-height: 1.12; letter-spacing: -.04em; }
-    .lead { max-width: 560px; margin: 0; color: var(--muted); font-size: 1.08rem; }
-    .contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 26px 0 38px; padding: 20px 22px; border: 1px solid #f0dce2; border-radius: 20px; background: var(--rose-soft); }
-    .contact p { margin: 0; }
-    .contact a { color: #8f3f5c; font-weight: 700; overflow-wrap: anywhere; }
-    section { margin: 30px 0 42px; }
-    h2 { margin: 0 0 14px; font-size: 1.35rem; letter-spacing: -.02em; }
-    .faq { display: grid; gap: 12px; }
-    article { padding: 18px 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
-    h3 { margin: 0 0 5px; font-size: 1rem; }
-    article p { margin: 0; color: var(--muted); }
-    .language { margin-top: 52px; padding-top: 34px; border-top: 1px solid var(--line); }
-    footer { padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
-    footer p { margin: 5px 0; }
-    a:focus-visible { outline: 3px solid #bd6480; outline-offset: 3px; border-radius: 4px; }
-    @media (max-width: 520px) { main { padding-top: 42px; } .contact { align-items: flex-start; flex-direction: column; } }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <header>
+  <main id="top" class="support-page">
+    <nav class="site-nav" aria-label="Main navigation"><a class="brand" href="index.html">little today<span>今日份</span></a><div><a href="index.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></div></nav>
+    <header id="english" lang="en">
+      <div class="stickers" aria-hidden="true"><img src="assets/weatherSunshine.png" alt=""><img src="assets/moodOkay.png" alt=""><img src="assets/dailyHeart.png" alt=""></div>
       <div class="eyebrow">App Support</div>
       <h1>Little Today: Mood Diary</h1>
       <p class="lead">A small place to keep a sticker, a sentence, or a photo from today.</p>
+      <nav class="language-links" aria-label="Language"><a href="#english" lang="en">English</a><span aria-hidden="true">/</span><a href="#chinese" lang="zh-Hans">简体中文</a></nav>
     </header>
 
     <div class="contact" id="contact">
@@ -63,7 +29,7 @@
       <div class="faq">
         <article>
           <h3>How do I save a day?</h3>
-          <p>Choose a sticker for today. You can also add a note or attach a photo. Earlier dates are available to view; only today can be edited in the calendar.</p>
+          <p>Choose a sticker for today. You can also add a note or attach a photo. Today can always be edited. To add or edit earlier entries, enable Allow Editing Past Dates in Settings. Future dates are read-only.</p>
         </article>
         <article>
           <h3>How do I move my records to another device?</h3>
@@ -84,13 +50,13 @@
       </div>
     </section>
 
-    <section class="language" lang="zh-Hans" aria-labelledby="help-title-zh">
+    <section id="chinese" class="language" lang="zh-Hans" aria-labelledby="help-title-zh">
       <div class="eyebrow">中文支持</div>
       <h2 id="help-title-zh">使用帮助</h2>
       <div class="faq">
         <article>
           <h3>怎样记录一天？</h3>
-          <p>为今天选一张贴纸，也可以写文字或添加照片。过去的日期可以查看；日历里只有今天可以编辑。</p>
+          <p>为今天选一张贴纸，也可以写文字或添加照片。今天随时可以编辑。如需补记或修改过去的记录，请在设置中开启「允许编辑过去日期」。未来日期只读。</p>
         </article>
         <article>
           <h3>怎样把记录迁移到另一台设备？</h3>
@@ -112,6 +78,7 @@
     </section>
 
     <footer>
+      <a class="back-top" href="#top">Back to top · 回到顶部</a>
       <p>Little Today: Mood Diary</p>
       <p>For app support, email <a href="mailto:yui480145@gmail.com">yui480145@gmail.com</a>.</p>
       <p><a href="privacy.html">Privacy Policy · 隐私政策</a></p>

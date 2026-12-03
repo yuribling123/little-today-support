@@ -47,7 +47,6 @@ footer p{margin:5px 0}
 @media(max-width:600px){main{width:calc(100% - 32px)}
 .site-nav{padding:19px 0;gap:8px}
 .brand{font-size:23px}
-.brand span{display:none}
 .site-nav>div{gap:0}
 .site-nav>div a{padding:5px 10px}
 header{padding-top:32px}
@@ -68,10 +67,6 @@ h1{letter-spacing:-.8px}
 .privacy-page .privacy-letter{margin:0}
 .privacy-page .privacy-letter+.privacy-letter{margin-top:48px;padding-top:36px;border-top:1px dashed #c6c2b6}
 .privacy-page .letter-cover h2{font:normal clamp(2.3rem,6vw,3.7rem)/1.15 Georgia,"Songti SC",serif;letter-spacing:-1px;margin:13px 0 20px}
-.privacy-page .letter-index{display:flex;flex-wrap:wrap;gap:8px 20px;padding:20px 0;margin:0 0 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px}
-.privacy-page .letter-index p{flex-basis:100%;margin:0 0 4px;color:var(--muted)}
-.privacy-page .letter-index a{text-decoration:none}
-.privacy-page .letter-index a:hover,.privacy-page .letter-index a:focus-visible{text-decoration:underline}
 .privacy-page .letter-body{padding:6px 28px;background:#fffdf8;border:1px solid var(--line);border-radius:6px;box-shadow:0 3px 8px #3b302504}
 .privacy-page .letter-chapter{margin:0;padding:24px 0;border-bottom:1px solid var(--line)}
 .privacy-page .letter-chapter:last-child{border-bottom:0}
@@ -100,7 +95,11 @@ h1{letter-spacing:-.8px}
 .page-tabs a[aria-current="page"]{background:var(--ink);color:var(--paper)}
 .page-tabs a:hover{border-color:var(--line)}
 .support-page .language,.privacy-page .privacy-letter+.privacy-letter,.terms-language+.terms-language{border-top:0;margin-top:0;padding-top:0}
-@media(max-width:600px){.page-tabs a{padding:7px 16px}.site-nav{flex-wrap:nowrap}}
+@media(max-width:600px){
+.page-tabs{flex-wrap:nowrap;justify-content:space-between;gap:2px}
+.page-tabs a{flex:0 0 auto;white-space:nowrap;padding:9px 4px;font-size:clamp(10px,2.8vw,14px)}
+.site-nav{flex-wrap:nowrap}
+}
 
 /* Consistent text-only headings on all document pages. */
 .document-header{max-width:720px;padding:48px 0 30px}
@@ -108,3 +107,5 @@ h1{letter-spacing:-.8px}
 .document-header .lead{font-size:17px;color:var(--muted);max-width:620px}
 .document-header .updated{font-size:13px;color:var(--muted);margin-top:20px}
 @media(max-width:600px){.document-header{padding-top:32px}.document-header h1{letter-spacing:-.8px}}
+
+.document-header .eyebrow{text-transform:none}

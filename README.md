@@ -1,10 +1,13 @@
 # Little Today Support
 
+网站总入口 / Website: [Little Today](https://yuribling123.github.io/little-today-support/)
+
 ## English
 
 The standalone support and privacy policy website for Little Today.
 
-- Support: `support/index.html`
+- Home: `support/index.html`
+- Support: `support/support.html`
 - Privacy policy: `support/privacy.html`
 
 The original bilingual English and Chinese content and contact email are preserved. GitHub Actions deploys the `support` directory to GitHub Pages.
@@ -12,14 +15,16 @@ The original bilingual English and Chinese content and contact email are preserv
 In the repository's Settings → Pages, set Source to GitHub Actions. Changes to the `support` directory or deployment workflow pushed to `main` trigger automatic deployment.
 
 Once deployment succeeds, use these URLs:
-- Support: https://yuribling123.github.io/little-today-support/
+- Home: https://yuribling123.github.io/little-today-support/
+- Support: https://yuribling123.github.io/little-today-support/support.html
 - Privacy policy: https://yuribling123.github.io/little-today-support/privacy.html
 
 ## 中文
 
 Little Today 的独立技术支持与隐私政策网站。
 
-- 技术支持：`support/index.html`
+- 首页：`support/index.html`
+- 技术支持：`support/support.html`
 - 隐私政策：`support/privacy.html`
 
 保留原有中英双语内容和联系邮箱。GitHub Actions 将 `support` 目录部署到 GitHub Pages。
@@ -27,7 +32,8 @@ Little Today 的独立技术支持与隐私政策网站。
 在仓库 Settings → Pages 中将 Source 设为 GitHub Actions，推送至 main 后自动部署。
 
 部署成功后使用：
-- 技术支持：https://yuribling123.github.io/little-today-support/
+- 首页：https://yuribling123.github.io/little-today-support/
+- 技术支持：https://yuribling123.github.io/little-today-support/support.html
 - 隐私政策：https://yuribling123.github.io/little-today-support/privacy.html
 
 ## Design / 页面设计

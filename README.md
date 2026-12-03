@@ -35,3 +35,18 @@ Little Today 的独立技术支持与隐私政策网站。
 Both pages share `support/style.css` and locally bundled app illustrations in `support/assets/`. No external fonts or scripts are loaded.
 
 两个页面共用 `support/style.css`，App 原有插画保存在 `support/assets/`，不加载外部字体或脚本。
+
+## Terms of Use / 用户协议
+
+- Page / 页面：`support/terms.html`
+- URL: https://yuribling123.github.io/little-today-support/terms.html
+
+The bilingual terms cover lifetime membership, feature and content changes, and one month’s advance in-app notice before ending maintenance or major services, subject to the exceptions stated in the terms.
+
+中英双语协议说明永久会员权益、功能与内容调整，以及停止维护或终止主要服务时提前一个月通过 App 内公告通知的安排及例外。
+
+## Resources & Copyright / 资源与版权说明
+
+- Page: `support/credits.html` (linked from every page footer).
+- English by default; shares the existing Chinese/English switch and language preference.
+- Commercial-use descriptions and resource names are supplied by the developer; no independent license verification is implied.

@@ -39,14 +39,6 @@ section{margin:30px 0 40px}
 .faq article p{color:var(--muted);margin:0}
 .language{padding-top:36px;margin-top:48px;border-top:1px dashed #c6c2b6}
 .language>.eyebrow{margin-bottom:12px}
-.privacy-page>section:not(.language),.privacy-page .language article{background:#fffdf9;margin:0;padding:22px 32px;border-left:1px solid var(--line);border-right:1px solid var(--line)}
-.privacy-page>header+section{padding-top:32px;border-top:1px solid var(--line);border-radius:8px 8px 0 0}
-.privacy-page>section:has(+.language),.privacy-page .language article:last-child{padding-bottom:30px;border-bottom:1px solid var(--line);border-radius:0 0 8px 8px}
-.privacy-page .language>.lead{margin-bottom:20px}
-.privacy-page .language>.updated{margin-bottom:30px}
-.privacy-page .language article:first-of-type{padding-top:32px;border-top:1px solid var(--line);border-radius:8px 8px 0 0}
-.privacy-page section p{max-width:68ch}
-.privacy-page article p:last-child,.privacy-page section>p:last-child{margin-bottom:0}
 footer{border-top:1px solid var(--line);padding-top:24px;margin-top:44px;font-size:14px;color:var(--muted)}
 footer p{margin:5px 0}
 .back-top{display:inline-block;margin-bottom:18px;font-size:13px}
@@ -65,10 +57,47 @@ h1{letter-spacing:-.8px}
 .faq{grid-template-columns:1fr}
 .contact{padding:24px}
 .faq article{padding:22px}
-.privacy-page>section:not(.language),.privacy-page .language article{padding:20px}
 .language{margin-top:36px;padding-top:30px}
 }
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 }
 
+
+/* Privacy uses the same paper, typography and navigation as Support. */
+.privacy-page .privacy-letter{margin:0}
+.privacy-page .privacy-letter+.privacy-letter{margin-top:48px;padding-top:36px;border-top:1px dashed #c6c2b6}
+.privacy-page .letter-cover h2{font:normal clamp(2.3rem,6vw,3.7rem)/1.15 Georgia,"Songti SC",serif;letter-spacing:-1px;margin:13px 0 20px}
+.privacy-page .letter-index{display:flex;flex-wrap:wrap;gap:8px 20px;padding:20px 0;margin:0 0 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px}
+.privacy-page .letter-index p{flex-basis:100%;margin:0 0 4px;color:var(--muted)}
+.privacy-page .letter-index a{text-decoration:none}
+.privacy-page .letter-index a:hover,.privacy-page .letter-index a:focus-visible{text-decoration:underline}
+.privacy-page .letter-body{padding:6px 28px;background:#fffdf8;border:1px solid var(--line);border-radius:6px;box-shadow:0 3px 8px #3b302504}
+.privacy-page .letter-chapter{margin:0;padding:24px 0;border-bottom:1px solid var(--line)}
+.privacy-page .letter-chapter:last-child{border-bottom:0}
+.privacy-page .letter-chapter h3{font-size:20px;margin-bottom:12px}
+.privacy-page .letter-chapter p{margin:0 0 14px}
+.privacy-page .letter-chapter p:last-child{margin-bottom:0}
+@media(max-width:600px){.privacy-page .letter-body{padding:4px 20px}.privacy-page .letter-chapter{padding:22px 0}}
+
+/* Terms of use */
+.terms-language{margin:0}
+.terms-language>header{max-width:720px}
+.terms-body{background:#fffdf9;border:1px solid var(--line);border-radius:8px;padding:8px 32px}
+.terms-body article{padding:24px 0;border-bottom:1px solid var(--line)}
+.terms-body article:last-child{border-bottom:0}
+.terms-body article p:last-child{margin-bottom:0}
+.terms-language+.terms-language{margin-top:48px;padding-top:12px;border-top:1px dashed #c6c2b6}
+@media(max-width:600px){.terms-body{padding:4px 20px}.site-nav{flex-wrap:wrap}.site-nav>div{flex-wrap:wrap}}
+
+/* Shared navigation and a single visible language. */
+[hidden]{display:none!important}
+.language-toggle{font:inherit;font-size:14px;color:var(--rose);background:#fffdf8;border:1px solid var(--line);border-radius:20px;padding:7px 16px;cursor:pointer;white-space:nowrap}
+.language-toggle:hover{background:var(--pink)}
+.language-toggle:focus-visible{outline:3px solid var(--rose);outline-offset:4px}
+.page-tabs{display:flex;gap:8px;padding:18px 0 0;flex-wrap:wrap}
+.page-tabs a{padding:8px 20px;border-radius:24px;text-decoration:none;color:var(--muted);border:1px solid transparent;font-size:15px}
+.page-tabs a[aria-current="page"]{background:var(--ink);color:var(--paper)}
+.page-tabs a:hover{border-color:var(--line)}
+.support-page .language,.privacy-page .privacy-letter+.privacy-letter,.terms-language+.terms-language{border-top:0;margin-top:0;padding-top:0}
+@media(max-width:600px){.page-tabs a{padding:7px 16px}.site-nav{flex-wrap:nowrap}}

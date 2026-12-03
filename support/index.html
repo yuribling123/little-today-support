@@ -3,86 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Help and contact information for Little Today: Mood Diary.">
+  <meta name="description" content="Official home for Little Today: Mood Diary.">
   <meta name="theme-color" content="#fbf8f5">
-  <title>Support · Little Today: Mood Diary</title>
+  <title>Home · Little Today: Mood Diary</title>
   <link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
 </head>
 <body>
   <main id="top" class="support-page">
-    <nav class="site-nav" aria-label="Main navigation"><a class="brand" href="index.html">little today<span>今日份</span></a><div><a href="index.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></div></nav>
-    <header id="english" lang="en">
-      <div class="stickers" aria-hidden="true"><img src="assets/weatherSunshine.png" alt=""><img src="assets/moodOkay.png" alt=""><img src="assets/dailyHeart.png" alt=""></div>
-      <div class="eyebrow">App Support</div>
-      <h1>Little Today: Mood Diary</h1>
-      <p class="lead">A small place to keep a sticker, a sentence, or a photo from today.</p>
-      <nav class="language-links" aria-label="Language"><a href="#english" lang="en">English</a><span aria-hidden="true">/</span><a href="#chinese" lang="zh-Hans">简体中文</a></nav>
-    </header>
-
-    <div class="contact" id="contact">
-      <p>Need a hand or want to share feedback?</p>
-      <a href="mailto:yui480145@gmail.com">yui480145@gmail.com</a>
-    </div>
-
-    <section aria-labelledby="help-title">
-      <h2 id="help-title">Help</h2>
-      <div class="faq">
-        <article>
-          <h3>How do I save a day?</h3>
-          <p>Choose a sticker for today. You can also add a note or attach a photo. Today can always be edited. To add or edit earlier entries, enable Allow Editing Past Dates in Settings. Future dates are read-only.</p>
-        </article>
-        <article>
-          <h3>How do I move my records to another device?</h3>
-          <p>In Settings, export a ZIP backup and save it somewhere you can reach from the other device. On that device, choose Import Backup and select the ZIP. Review the preview before importing. Existing entries and monthly notes are kept; the import adds missing dates and months.</p>
-        </article>
-        <article>
-          <h3>How do I sync with iCloud?</h3>
-          <p>Turn on iCloud Sync in Settings while signed in to iCloud. After changing the switch, fully quit and reopen the app. Sync availability also depends on your iCloud account and Apple’s services.</p>
-        </article>
-        <article>
-          <h3>How do I restore my one-time purchase?</h3>
-          <p>Open the membership screen in the app and tap Restore Purchases. Make sure you are using the Apple Account that made the purchase.</p>
-        </article>
-        <article>
-          <h3>Where are my records stored?</h3>
-          <p>Records are stored on your device. If you enable iCloud Sync, SwiftData uses your private iCloud database to sync records across your devices. ZIP backups are saved wherever you choose in the Files interface.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="chinese" class="language" lang="zh-Hans" aria-labelledby="help-title-zh">
-      <div class="eyebrow">中文支持</div>
-      <h2 id="help-title-zh">使用帮助</h2>
-      <div class="faq">
-        <article>
-          <h3>怎样记录一天？</h3>
-          <p>为今天选一张贴纸，也可以写文字或添加照片。今天随时可以编辑。如需补记或修改过去的记录，请在设置中开启「允许编辑过去日期」。未来日期只读。</p>
-        </article>
-        <article>
-          <h3>怎样把记录迁移到另一台设备？</h3>
-          <p>在「我的」中导出 ZIP 备份，并保存到另一台设备可访问的位置。然后在另一台设备选择「导入备份」，选中 ZIP 并查看预览。已有的同日记录和同月便签会保留，只补入缺少的内容。</p>
-        </article>
-        <article>
-          <h3>怎样使用 iCloud 同步？</h3>
-          <p>登录 iCloud 后，在「我的」中开启 iCloud 同步。切换开关后，请完全退出并重新打开 App。同步还取决于 iCloud 账号状态和 Apple 服务是否可用。</p>
-        </article>
-        <article>
-          <h3>怎样恢复一次性购买？</h3>
-          <p>打开会员页面并点「恢复购买」。请确认设备登录的是完成购买时使用的 Apple 账号。</p>
-        </article>
-        <article>
-          <h3>我的记录保存在哪里？</h3>
-          <p>记录保存在设备本地。开启 iCloud 同步后，记录会通过你的 iCloud 私有数据库在设备间同步。ZIP 备份保存在你通过「文件」选择的位置。</p>
-        </article>
-      </div>
-    </section>
-
-    <footer>
-      <a class="back-top" href="#top">Back to top · 回到顶部</a>
-      <p>Little Today: Mood Diary</p>
-      <p>For app support, email <a href="mailto:yui480145@gmail.com">yui480145@gmail.com</a>.</p>
-      <p><a href="privacy.html">Privacy Policy · 隐私政策</a></p>
-    </footer>
+    <nav class="site-nav" aria-label="Main navigation"><a class="brand" href="index.html">little today<span data-en="Mood Diary" data-zh="今日份">Mood Diary</span></a><button class="language-toggle" type="button" aria-label="Switch to Chinese">简体中文</button></nav><nav class="page-tabs" aria-label="Pages"><a href="index.html" data-en="Home" data-zh="首页" aria-current="page">Home</a><a href="support.html" data-en="Support" data-zh="支持">Support</a><a href="privacy.html" data-en="Privacy" data-zh="隐私政策">Privacy</a><a href="terms.html" data-en="Terms" data-zh="用户协议">Terms</a></nav>
+<header data-language="en"><div class="stickers" aria-hidden="true"><img src="assets/weatherSunshine.png" alt=""><img src="assets/moodOkay.png" alt=""><img src="assets/dailyHeart.png" alt=""></div><div class="eyebrow">Explore Little Today</div><h1>Little Today: Mood Diary</h1><p class="lead">A small place to keep a sticker, a sentence, or a photo from today.</p></header><header data-language="zh" hidden><div class="stickers" aria-hidden="true"><img src="assets/weatherSunshine.png" alt=""><img src="assets/moodOkay.png" alt=""><img src="assets/dailyHeart.png" alt=""></div><div class="eyebrow">了解今日份</div><h1>今日份 · 心情日记</h1><p class="lead">用一张贴纸、一句话或一张照片，留住今天。</p></header><section class="faq" aria-label="Explore"><article><h2 data-en="Here to help" data-zh="使用帮助">Here to help</h2><p data-en="Find answers about journaling, backups, iCloud sync, and purchases." data-zh="了解日常记录、备份、iCloud 同步和购买相关问题。">Find answers about journaling, backups, iCloud sync, and purchases.</p><a href="support.html" data-en="Visit Support" data-zh="查看使用帮助">Visit Support</a></article><article><h2 data-en="Your privacy" data-zh="你的隐私">Your privacy</h2><p data-en="Learn how your entries and photos are stored." data-zh="了解记录与照片的保存方式。">Learn how your entries and photos are stored.</p><a href="privacy.html" data-en="Read Privacy Policy" data-zh="阅读隐私政策">Read Privacy Policy</a></article><article><h2 data-en="Using Little Today" data-zh="使用今日份">Using Little Today</h2><p data-en="Read about membership, features, and service terms." data-zh="了解会员权益、功能及服务条款。">Read about membership, features, and service terms.</p><a href="terms.html" data-en="Read Terms of Use" data-zh="阅读用户协议">Read Terms of Use</a></article></section>    <footer><a class="back-top" href="#top" data-en="Back to top" data-zh="回到顶部">Back to top</a><p data-en="Little Today: Mood Diary" data-zh="今日份 · 心情日记">Little Today: Mood Diary</p><p><a href="support.html" data-en="Support" data-zh="技术支持">Support</a> · <a href="privacy.html" data-en="Privacy Policy" data-zh="隐私政策">Privacy Policy</a> · <a href="terms.html" data-en="Terms of Use" data-zh="用户协议">Terms of Use</a></p><p><a href="mailto:yui480145@gmail.com">yui480145@gmail.com</a></p><p><a href="credits.html" data-en="Resources &amp; Copyright" data-zh="资源与版权说明">Resources &amp; Copyright</a></p></footer>
   </main>
 </body>
 </html>

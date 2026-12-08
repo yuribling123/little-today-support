@@ -109,3 +109,14 @@ h1{letter-spacing:-.8px}
 @media(max-width:600px){.document-header{padding-top:32px}.document-header h1{letter-spacing:-.8px}}
 
 .document-header .eyebrow{text-transform:none}
+.android-beta {
+  margin: 24px 0;
+  padding: 22px 24px;
+  border: 2px solid #c77e92;
+  border-radius: 20px;
+  background: #fff0f4;
+  color: #573943;
+  text-align: center;
+}
+.android-beta strong { font-size: 1.2rem; }
+.android-beta p { margin: 8px 0 0; }

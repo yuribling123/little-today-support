@@ -1,7 +1,7 @@
 (() => {
   const toggle = document.querySelector('.language-toggle');
-  let language = 'en';
-  try { language = localStorage.getItem('little-today-language') === 'zh' ? 'zh' : 'en'; } catch {}
+  let language = 'zh';
+  try { language = localStorage.getItem('little-today-language') === 'en' ? 'en' : 'zh'; } catch {}
   function apply(next) {
     language = next;
     document.documentElement.lang = next === 'zh' ? 'zh-Hans' : 'en';
